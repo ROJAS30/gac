@@ -1,0 +1,62 @@
+﻿@{
+    ViewData["Title"] = "Inicio";
+}
+
+<div class="container-fluid p-0">
+    <div id="carouselExampleCaptions" class="carousel slide position-relative" data-bs-ride="carousel">
+
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"></button>
+        </div>
+
+        <div id="carouselExampleCaptions" class="carousel slide position-relative" data-bs-ride="carousel">
+
+            <div class="carousel-inner">
+
+                <div class="carousel-item active position-relative">
+                    <img src="img/Hero.jpg" class="d-block w-100" style="height: 800px; object-fit: cover;">
+                    <div class="carousel-overlay"></div>
+                </div>
+
+                <div class="carousel-item position-relative">
+                    <img src="img/Hero2.jpg" class="d-block w-100" style="height: 800px; object-fit: cover;">
+                    <div class="carousel-overlay"></div>
+                </div>
+
+                <div class="carousel-item position-relative">
+                    <img src="img/Hero3.jpg" class="d-block w-100" style="height: 800px; object-fit: cover;">
+                    <div class="carousel-overlay"></div>
+                </div>
+
+            </div>
+
+            <!-- TEXTO FIJO -->
+            <div class="carousel-content text-white">
+                <h1 class="fw-bold">
+                    Gestiona tu condominio <span class="texto-l">sin complicaciones</span>
+                </h1>
+
+                <p class="hero-text mt-3">
+                    Administra residentes, pagos y empleados desde una sola plataforma,
+                    optimizando la gestión de tu condominio de forma rápida y segura.
+                </p>
+
+                <div class="mt-4">
+                    <a href="#" class="btn btn-primary btn-lg me-2">Iniciar sesión</a>
+                    <a href="#" class="btn btn-outline-light btn-lg">Ver más</a>
+                </div>
+            </div>
+
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+
+    </div>
+</div>

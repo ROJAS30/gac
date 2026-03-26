@@ -1,0 +1,141 @@
+/* Tamaño base del font y responsive */
+html {
+    font-size: 14px;
+    position: relative;
+    min-height: 100%;
+}
+
+@media (min-width: 768px) {
+    html {
+        font-size: 16px;
+    }
+}
+
+body {
+    margin-bottom: 60px;
+}
+
+/* Enfoque en botones y formularios */
+.btn:focus,
+.btn:active:focus,
+.btn-link.nav-link:focus,
+.form-control:focus,
+.form-check-input:focus {
+    box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+/* Placeholder de formularios */
+.form-floating > .form-control-plaintext::placeholder,
+.form-floating > .form-control::placeholder {
+    color: var(--bs-secondary-color);
+    text-align: end;
+}
+
+.form-floating > .form-control-plaintext:focus::placeholder,
+.form-floating > .form-control:focus::placeholder {
+    text-align: start;
+}
+
+/* Overlay del carrusel */
+.carousel-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to right, rgba(0,0,0,0.8), rgba(0,0,0,0.5));
+    z-index: 1;
+}
+
+/* Contenido del carrusel */
+.carousel-content {
+    position: absolute;
+    top: 50%;
+    left: 5%;
+    transform: translateY(-50%);
+    z-index: 2;
+    max-width: 700px;
+    animation: fadeSlide 1.2s ease;
+    color: white;
+}
+
+    /* Títulos principales */
+    .carousel-content h1 {
+        font-family: 'Poppins', sans-serif;
+        font-weight: 700;
+        font-size: 4.5rem;
+        line-height: 1.2;
+        margin: 0;
+    }
+
+/* Texto "sin complicaciones" */
+.texto-l {
+    color: #6ea8fe; /* azul pastel */
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* Párrafo debajo del título */
+.hero-text {
+    font-family: 'Inter', sans-serif;
+    font-size: 1.1rem;
+    color: #f1f1f1;
+    max-width: 500px;
+    margin-top: 1rem;
+}
+
+/* Animación del contenido */
+@keyframes fadeSlide {
+    from {
+        opacity: 0;
+        transform: translateY(-40%) translateX(-30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(-50%) translateX(0);
+    }
+}
+
+/* Botón primario */
+.btn-primary {
+    background-color: #258cfb;
+    border-color: #258cfb;
+}
+
+    .btn-primary:hover {
+        background-color: #5a94e6;
+        color: white;
+    }
+
+/* Responsivo para móviles */
+@media (max-width: 768px) {
+    .carousel-content {
+        left: 20px;
+        max-width: 90%;
+    }
+
+        .carousel-content h1 {
+            font-size: 2.2rem;
+        }
+
+    .texto-l {
+        white-space: normal;
+    }
+
+    .hero-text {
+        font-size: 0.95rem;
+        max-width: 100%;
+    }
+
+    .carousel-content .btn {
+        display: block;
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .carousel-item img {
+        height: 500px;
+        object-fit: cover;
+    }
+}
